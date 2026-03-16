@@ -106,4 +106,6 @@ HTTPS
 git clone git@github.com:Yntzie/indonesian-sms-spam-classification-indobert.git
 
 or SSH
+git clone git@github.com:Yntzie/indonesian-sms-spam-classification-indobert.git
+
 pip install -r requirements.txt
